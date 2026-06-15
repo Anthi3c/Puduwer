@@ -3,7 +3,7 @@
 -- https://www.phpmyadmin.net/
 --
 -- Servidor: 127.0.0.1
--- Tiempo de generación: 15-06-2026 a las 21:28:36
+-- Tiempo de generación: 15-06-2026 a las 23:37:58
 -- Versión del servidor: 10.4.32-MariaDB
 -- Versión de PHP: 8.2.12
 
@@ -42,7 +42,8 @@ CREATE TABLE `alumnos` (
 
 INSERT INTO `alumnos` (`rut`, `nombre`, `edad`, `tipo_usuario`, `created_at`, `updated_at`) VALUES
 ('12345678-9', 'Florencia Flores', 20, 'alumno', '2026-06-15 23:22:53', '2026-06-15 23:22:53'),
-('17632849-K', 'Armando Casas Rojas', 23, 'alumno', '2026-06-15 23:23:25', '2026-06-15 23:23:25');
+('17632849-K', 'Armando Casas Rojas', 23, 'alumno', '2026-06-15 23:23:25', '2026-06-15 23:23:25'),
+('17657549-0', 'Elvis Teck', 15, 'alumno', '2026-06-16 01:35:10', '2026-06-16 01:35:10');
 
 -- --------------------------------------------------------
 
