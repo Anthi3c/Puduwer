@@ -31,7 +31,7 @@ class RendimientoAlumnoController extends Controller
             'anotaciones' => 'nullable|string',
         ]);
 
-        $rendimiento = RendimeintoAlumno::create($request->all());
+        $rendimiento = RendimientoAlumno::create($request->all());
         return response()->json($rendimiento, 201);
     }
 

@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "279478974303",
+    "project_id": "puduwer",
+    "storage_bucket": "puduwer.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:279478974303:android:3867b6574531b4b103a8ea",
+        "android_client_info": {
+          "package_name": "com.example.puduwer"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAsJ-PJfScnGH1B33mLZhTWwK_xF3L1olo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
