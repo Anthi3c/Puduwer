@@ -140,16 +140,7 @@ class _AlumnoHomeState extends State<AlumnoHome> {
                     color: Colors.white12,
                     borderRadius: BorderRadius.circular(12),
                   ),
-                  child: const Row(
-                    mainAxisAlignment: MainAxisAlignment.center,
-                    children: [
-                      Text('🐭', style: TextStyle(fontSize: 40)),
-                      SizedBox(width: 12),
-                      Icon(Icons.arrow_forward, color: Colors.white70, size: 24),
-                      SizedBox(width: 12),
-                      Text('🦁', style: TextStyle(fontSize: 40)),
-                    ],
-                  ),
+                  child: Image.network('https://i.imgur.com/cIkwrZD.png')
                 ),
                 const SizedBox(height: 14),
                 SizedBox(
